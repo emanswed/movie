@@ -1,0 +1,141 @@
+*{margin:0;
+  padding:0;}
+
+  body {
+    background-image: url('assets/BG.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    background-attachment: fixed;
+  }
+
+.nav{
+  background-color: rgb(61, 61, 61);
+  height: 50px;
+  width: 100%;
+  position: fixed;
+  z-index: 1;
+
+}
+
+.nav button{
+  margin-top:15px;
+  margin-right: 30px;
+  margin-left: 30px;
+  background-color: Transparent;
+  /* background-repeat:no-repeat; */
+  border: none;   
+  cursor: pointer;
+  color: white;
+  font-size: 15px;
+
+}
+ /* .nav button:focus {
+        color: #000;
+        font-weight: bolder;
+      } */
+.nav button:hover{
+  color: black ;
+}
+
+
+
+.sec1{
+  display: flex;
+  justify-content: center;
+}
+.page{
+  height: 100%;
+  background-color: rgb(67, 90, 100);
+  width: 1100px;
+  margin-top:100px;
+  /* display: flex;
+  justify-content: center; */
+}
+
+.card{
+  display: flex;
+  flex-direction:column;
+ align-items: center;
+ width: 325px;
+ height: 430px;
+ padding-top: 50px;
+ background-color: gray;
+ margin: 20px;
+
+ position: relative; /* <-- add this */
+ overflow: hidden; /* optional, if you want to cut overflow */
+}
+
+.all{
+  /* display: flex;
+  flex-direction:row; */
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.card img{
+  height: 320px;
+  width: 240px;
+}
+.card h3{
+  padding-top: 20px;
+  font-size: 15px;
+}
+
+/* .page-button:focus {
+  color: #000;
+  font-weight: bolder;
+} */
+
+.page-button{
+  background-color: Transparent;
+  border: none;   
+  cursor: pointer;
+  color: white;
+  font-size: 15px;
+  margin: 21px;
+ 
+}
+
+
+.all button{
+  margin-top: 15px;
+  padding: 10px;
+  background-color: rgb(63, 63, 63);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.details{
+  position: absolute;
+  margin-left: 15px;
+  margin-top: 20px;
+  margin-right:15px ;
+  /* margin-bottom: 20px; */
+  /* z-index: 1; */
+ text-align: center;
+ background-color: rgb(67, 90, 100);
+ padding:15px;
+ border: 2px solid black;
+ /* position:relative; */
+bottom: 150px;
+}
+.details h1{
+  margin-top: 15px;
+  /* margin-bottom: 20px; */
+}
+.details p{
+  color: white;
+}
+
+
+/* .pagination{
+  display: flex;
+  align-items: center;
+} */
+/* .pages{
+  
+  position: fixed;
+} */
